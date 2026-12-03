@@ -22,3 +22,21 @@ structures, validation, and helper methods.  Do not edit test_system.py.
 
 # Write the entire ParcelDesk class below.
 class ParcelDesk:
+    def __init__(self):
+        pass
+    
+    # def register(id, owner) -> Parcel:
+    #     return(Parcel(id, owner))
+
+
+    # def find(id) -> Parcel:
+    #     return(Parcel)
+
+
+    # def pending_for(owner) -> list[str]:
+
+    # def pickup(id, owner) -> str:
+
+    # def history() -> list[str]:
+
+    # def len(desk):

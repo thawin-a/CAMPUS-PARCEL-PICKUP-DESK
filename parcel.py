@@ -112,6 +112,6 @@ class Parcel:
         'PK-2 | Nok | collected'
         """
         # TODO
-        return print(f'{self._tracking_id} | {self._owner}| {self._collected}.')
+        return print(f"{self._tracking_id} | {self._owner}| {self._collected}")
         # raise NotImplementedError('TODO: Parcel.__str__')
 
